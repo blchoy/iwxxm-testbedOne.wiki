@@ -8,16 +8,16 @@ This is the first of a series of workshops to explore what and how meteorologica
 
 ## II. The MET on SWIM setting
 
-In this workshop we would like to explore what is the overall setting for an institution to set up and provide MET information and services over SWIM.  To start the debate I prepared the following diagram with existing/known entities in black borders/lines together with entities which I think is essential for a complete set up in pink borders/lines:
+In this workshop we would like to explore what is the overall setting for an institution to set up and provide MET information and services over SWIM.  To start the debate I would like to bring up the famous relationship diagram being promoted for SWIM: 
+
+![Block 3 Relationship](https://user-images.githubusercontent.com/30064374/95408993-5355ce80-0953-11eb-986d-bacaafba3367.png)
+
+Then the following diagram with existing/known entities in black borders/lines together with entities which I think is essential for a complete set up in pink borders/lines:
 
 ![MET-SWIM Relationship](https://user-images.githubusercontent.com/30064374/95407611-16d4a380-0950-11eb-899c-2925235443af.png)
 
 From a consumer's perspective, they may be seeing the following (apologies for the slightly different naming of entities in the two diagrams.  They were prepared at different times):
 
 ![Block 3 Interaction](https://user-images.githubusercontent.com/30064374/95408647-8c417380-0952-11eb-936a-289971d9b069.png)
-
-which is derived from the famous relationship diagram being promoted for SWIM:
-
-![Block 3 Relationship](https://user-images.githubusercontent.com/30064374/95408993-5355ce80-0953-11eb-986d-bacaafba3367.png)
 
 ## III. The debate
