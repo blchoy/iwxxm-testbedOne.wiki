@@ -21,3 +21,7 @@ The following diagram with existing/known entities in black borders/lines togeth
 ![MET-SWIM Relationship](https://user-images.githubusercontent.com/30064374/95407611-16d4a380-0950-11eb-899c-2925235443af.png)
 
 ## III. The debate
+
+### 1. The role of national centres and regional centres / brokers with B2C information exchange methods like MQ and Web Services
+
+### 2. What is the need of our end-users?  Information or information service?
