@@ -5,7 +5,7 @@
     * [Other text products in ICAO Annex 3](https://github.com/blchoy/iwxxm-testbedOne/wiki/DN-2020_05)
     * [Test Cases](https://github.com/blchoy/iwxxm-testbedOne/wiki/DN2020_02)
 * [Alignment with AIRM](https://github.com/blchoy/iwxxm-testbedOne/wiki/DN-2019_02)
-* [MET on SWIM](https://github.com/blchoy/iwxxm-testbedOne/wiki/DN-2020_01)
 * [IWXXM-JSON Implementation](https://github.com/blchoy/iwxxm-testbedOne/wiki/DN2020_03)
+* [MET on SWIM](https://github.com/blchoy/iwxxm-testbedOne/wiki/DN-2020_01)
 * Other Activities:
     * [Workshop-1](https://github.com/blchoy/iwxxm-testbedOne/wiki/workshop-1)
