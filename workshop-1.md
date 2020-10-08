@@ -12,7 +12,7 @@ In this workshop we would like to explore what is the overall setting for an ins
 
 ![MET-SWIM Relationship](https://user-images.githubusercontent.com/30064374/95407611-16d4a380-0950-11eb-899c-2925235443af.png)
 
-From a users' perspective, they may be seeing (apologies for the slightly different naming of entities in the two diagrams.  They were prepared at different times):
+From a users' perspective, they may be seeing the following (apologies for the slightly different naming of entities in the two diagrams.  They were prepared at different times):
 
 ![Block 3 Interaction](https://user-images.githubusercontent.com/30064374/95408647-8c417380-0952-11eb-936a-289971d9b069.png)
 
