@@ -1,0 +1,15 @@
+# Workshop 1
+
+## I. Introduction
+
+This is the first of a series of workshops to explore what and how meteorological (MET) information and services are being provided in the SWIM environment (MET on SWIM).  In this workshop, things (responsible entities, infrastructure, hardware and software, specifications, technologies, methodologies, procedures, etc.) which we believe are important for MET on SWIM are identified and discussed.
+
+**CAVEAT:** Information provided on this wiki page is for the sake of debate and the reader shall not take this as the official understanding, opinion and/or decision of any person or organisation with regard to the actual implementation of MET on SWIM.
+
+## II. The MET on SWIM setting
+
+In this workshop we would like to explore what is the overall setting for an institution to set up and provide MET information and services over SWIM.  To start the debate I prepared the following diagram with existing/known entities in black borders/lines together with entities which I think is essential for a complete set up in pink borders/lines:
+
+![MET-SWIM Relationship](https://user-images.githubusercontent.com/30064374/95407611-16d4a380-0950-11eb-899c-2925235443af.png)
+
+## III. The debate
