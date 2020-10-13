@@ -8,7 +8,19 @@ This is the first of a series of workshops to explore what and how meteorologica
 
 ## II. The MET on SWIM setting
 
-In this workshop we would like to explore what is the overall setting for an institution to set up and provide MET information and services over SWIM.  To start the debate I would like to bring up the famous relationship diagram being promoted for SWIM (Diagram 1): 
+In this workshop we would like to explore what is the overall setting for an institution to set up and provide MET information and services over SWIM.
+
+I would like to first look into some of the available documents.  The Manual on System Wide Information Management (SWIM) Concept (ICAO Doc.10039) defines SWIM Enterprise and SWIM Region as below:
+
+* **SWIM Enterprise**.  A SWIM enterprise can be an ATM service provider (ASP), a group of ASPs, or an Airspace User, or an ATM support industry that has full control of the implementation planning and execution within the enterprise.
+
+* **SWIM Region**.  A collection of SWIM enterprises that have agreed upon common regional governance and internal standards. A region will be delineated by the area of influence of a given governance structure that defines the standards, policies, etc. that are applicable to all the participants within the region.
+
+Section 5.3 - Interconnecting SWIM Services Across ASP/Regional Boundaries further indicated that _"local SWIM enterprises are most likely to connect, by necessity, to similar enterprises through a series of bilateral agreements to achieve interoperability... there needs to be a means for the global provision and connection of services across SWIM enterprises."_
+
+![image](https://user-images.githubusercontent.com/30064374/95828091-1892d280-0d67-11eb-85e6-28687398cadb.png)
+
+To start the debate I would like to bring up the famous relationship diagram being promoted for SWIM (Diagram 1): 
 
 ![Block 3 Relationship](https://user-images.githubusercontent.com/30064374/95408993-5355ce80-0953-11eb-986d-bacaafba3367.png)
 
