@@ -18,7 +18,7 @@ I would like to first look into some of the available documents.  The Manual on 
 
 Section 5.3 - Interconnecting SWIM Services Across ASP/Regional Boundaries further indicated that _"local SWIM enterprises are most likely to connect, by necessity, to similar enterprises through a series of bilateral agreements to achieve interoperability... there needs to be a means for the global provision and connection of services across SWIM enterprises."_
 
-![image](https://user-images.githubusercontent.com/30064374/95828091-1892d280-0d67-11eb-85e6-28687398cadb.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/30064374/95828091-1892d280-0d67-11eb-85e6-28687398cadb.png" width="50%" class="center"/></p>
 
 The final draft of ICAO PANS-IM agreed by IMP/WG9 on 24 Oct 2019 points out that semantic interoperability, syntactic interoperability and metadata are essential for maintaining a common understanding of the meaning of the information in an information service payload.  In SWIM, semantic interoperability is achieved by aligning the meaning of the information exchanged with the Air Traffic Management Information Reference Model (AIRM); syntactic interoperability is achieved by establishing agreements in relation to data encoding; and metadata should be used to describe both the information service payload and the information service that delivers it.
 
@@ -44,15 +44,15 @@ As described in the final draft, an information service provider shall make avai
 
 To start the debate I would like to bring up the famous relationship diagram being promoted for SWIM (Diagram 1): 
 
-![Block 3 Relationship](https://user-images.githubusercontent.com/30064374/95408993-5355ce80-0953-11eb-986d-bacaafba3367.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/30064374/95408993-5355ce80-0953-11eb-986d-bacaafba3367.png" width="50%"/></p>
 
 From a consumer's perspective, they may be seeing the following with instances of classes (or objects) from the above diagram (Diagram 2):
 
-![Block 3 Interaction](https://user-images.githubusercontent.com/30064374/95408647-8c417380-0952-11eb-936a-289971d9b069.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/30064374/95408647-8c417380-0952-11eb-936a-289971d9b069.png" width="75%"/></p>
 
 The following diagram with existing/known entities in black borders/lines together with entities which I think is essential for a complete set up in pink borders/lines (Diagram 3):
 
-![MET-SWIM Relationship](https://user-images.githubusercontent.com/30064374/95407611-16d4a380-0950-11eb-899c-2925235443af.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/30064374/95407611-16d4a380-0950-11eb-899c-2925235443af.png" width="75%"/></p>
 
 ## III. The debate
 
