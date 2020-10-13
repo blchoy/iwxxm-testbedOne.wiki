@@ -58,4 +58,14 @@ The following diagram with existing/known entities in black borders/lines togeth
 
 ### 1. The role of national centres and regional centres / brokers with B2C information exchange methods like MQ and Web Services
 
+**Choy**
+
+Under ICAO Annex 3, the MET Service Provider (MSP) appointed by the MET Authority (MA) has roughly two roles: (i) Make local observations, forecasts and warnings and distribute them to local stakeholders and MSPs abroad, (ii) collect observations, forecasts and warnings from MSPs abroad and distribute them to local stakeholders.  These together with AFS and ROCs' + RODBs' "store and forward" exchange mechanism established an effective two layer approach - redistributing messages within the MET community before they are served to aviation stakeholders.  In the SWIM environment any MSP can provide its local information directly to local and remote aviation stakeholders through the B2C information services.  However, it is not user friendly (see the Smart Consuming Application in Diagram 2) and the varying network distances between a user and the MSPs may make the service level (e.g latency) highly uncertain.
+
+Do we want to continue to have the 2 layer approach?  Or we want to have one or more regional brokers to serve all aviation stakeholders within the region?  How to provide global service if different regions choose different approaches?
+
 ### 2. What is the need of our end-users?  Information or information service?
+
+**Choy**
+
+Up to this moment we usually describe the MET information we provide in terms of the name of the report it belongs (e.g. METAR) as ICAO Annex 3 provides a comprehensive specifications of these MET elements in the associated TAC templates.  Even with the information service overview described in the draft PANS-IM, it will be easy to do a reverse search to find which information service has a payload of METAR for example.  Looking forward when TAC has retired (and so must be the associated TAC templates) and the provision of MET parameters becomes popular, it will be more difficult to dig out the information services one needs without using a common set of metadata to describe the information payload.  There may also be a need to store the description by MSPs and relevant infrastructure may be required (see Diagram 3).
