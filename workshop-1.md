@@ -64,7 +64,7 @@ Under ICAO Annex 3, the MET Service Provider (MSP) appointed by the MET Authorit
 
 Do we want to continue to have the 2 layer approach?  Or we want to have one or more regional brokers to serve all aviation stakeholders within the region?  How to provide global service if different regions choose different approaches?
 
-A wild idea to preserve the 2 layer approach with existing technologies is shown in the diagram below.  Note that this only supports the passing of prepackaged collectives and subsequent request/reply with query.  To access higher fidelity local MET report one should directly access the MET Service Provider's interfaces:
+A wild idea to preserve the 2 layer approach with existing technologies is shown in the diagram below.  Note that this only supports the passing of prepackaged collectives and subsequent request/reply with query.  To access higher fidelity local MET reports one still needs to directly access the MET Service Provider's interfaces:
 
 <p align="center"><a href="https://user-images.githubusercontent.com/30064374/96028639-21c98f80-0e8c-11eb-8bd8-34eb7bbbc81e.png"><img src="https://user-images.githubusercontent.com/30064374/96028639-21c98f80-0e8c-11eb-8bd8-34eb7bbbc81e.png" width="75%"/></a></p>
 
