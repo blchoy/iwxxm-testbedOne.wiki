@@ -64,6 +64,10 @@ Under ICAO Annex 3, the MET Service Provider (MSP) appointed by the MET Authorit
 
 Do we want to continue to have the 2 layer approach?  Or we want to have one or more regional brokers to serve all aviation stakeholders within the region?  How to provide global service if different regions choose different approaches?
 
+A wild idea to preserve the 2 layer approach with existing technology is shown in the diagram below:
+
+<p align="center"><a href="https://user-images.githubusercontent.com/30064374/96025656-03619500-0e88-11eb-83de-460335e4a656.png"><img src="https://user-images.githubusercontent.com/30064374/96025656-03619500-0e88-11eb-83de-460335e4a656.png" width="50%"/></a></p>
+
 ### 2. What is the need of our end-users?  Information or information service?
 
 **Choy's argument**
