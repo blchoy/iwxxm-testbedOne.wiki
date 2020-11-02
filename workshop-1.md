@@ -68,7 +68,7 @@ A wild idea to preserve the 2-layer approach with existing technologies is shown
 
 <p align="center"><a href="https://user-images.githubusercontent.com/30064374/96028639-21c98f80-0e8c-11eb-8bd8-34eb7bbbc81e.png"><img src="https://user-images.githubusercontent.com/30064374/96028639-21c98f80-0e8c-11eb-8bd8-34eb7bbbc81e.png" width="75%"/></a></p>
 
-Having said that, the 2-layer approach is more appropriate to the exchange of "baseline information" like those mentioned in Annex 3.  To support the retrieval/distribution of high (spatial and temporal) fidelity data, the latency/timeliness and bandwidth requirements could impose tremendous pressure to the B2B layer.  In this scenario, direct (or through proxy) B2C could be the only solution.
+Having said that, the 2-layer approach is more appropriate to the exchange of "baseline information" like those mentioned in Annex 3.  To support the retrieval/distribution of high (spatial and temporal) fidelity data, the latency/timeliness and bandwidth requirements could impose tremendous pressure to the B2B layer.  In this scenario, direct (or through proxy if also act as a broker) B2C could be the only solution.
 
 ### 2. What is the need of our end-users?  Information or information service?
 
