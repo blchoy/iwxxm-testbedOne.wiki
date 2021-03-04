@@ -70,6 +70,8 @@ A wild idea to preserve the 2-layer approach with existing technologies is shown
 
 Having said that, the 2-layer approach is more appropriate to the exchange of "baseline information" like those mentioned in Annex 3.  To support the retrieval/distribution of high (spatial and temporal) fidelity data, the latency/timeliness and bandwidth requirements could impose tremendous pressure to the B2B layer.  In this scenario, direct (or through proxy if also act as a broker) B2C could be a solution.
 
+[Update] A recent discussion with our French experts indicated that MQ may not be a suitable mean for distribution of different sets of MET information to different users; a large number of MQs will have to be set up.  In the worst case if all 10 users need different combination of MET information, one may need to setup 10 separate MQs to meet their requirement!  It appears that AMHS which allows one to specify recipients still has its value in active MET information distribution.
+
 ### 2. What is the need of our end-users?  Information or information service?
 
 **Choy's argument**
@@ -86,4 +88,4 @@ There is no doubt that the AFS has been designed to be a highly available and sa
 
 <p align="center"><a href="https://user-images.githubusercontent.com/30064374/109994104-f31f5900-7d47-11eb-91d0-5455e7f61b77.png"><img src="https://user-images.githubusercontent.com/30064374/109994104-f31f5900-7d47-11eb-91d0-5455e7f61b77.png" width="50%"/></a></p>
 
-does not give any clues to the bottom-most two layers whether they should be a single medium, multiple but isolated mediums or multiple and connected mediums.  Each of these types have different challenges (e.g. high price for an isolated medium supporting high traffic, complexity of multiple but isolated mediums and security issues for multiple and connected mediums).  
+does not give any clues to the bottom-most two layers whether they should be a single medium, multiple but isolated mediums or multiple and connected mediums.  Each of these types have different challenges (e.g. high price for an isolated medium supporting high traffic, complexity of multiple but isolated mediums and security issues for multiple and connected mediums).  In any case, it appears that non-MET members of the aviation community are not aware of the high traffic currently involved in exchanges outside the AFS.  This will definitely make the option for having a single medium for the transport layer more difficult to achieve.
