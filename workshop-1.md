@@ -70,7 +70,7 @@ A wild idea to preserve the 2-layer approach with existing technologies is shown
 
 Having said that, the 2-layer approach is more appropriate to the exchange of "baseline information" like those mentioned in Annex 3.  To support the retrieval/distribution of high (spatial and temporal) fidelity data, the latency/timeliness and bandwidth requirements could impose tremendous pressure to the B2B layer.  In this scenario, direct (or through proxy if also act as a broker) B2C could be a solution.
 
-[Update] A recent discussion with our French experts indicated that MQ may not be a suitable mean for distribution of different sets of MET information to different users; a large number of MQs may need to be set up.  In the worst case if all 10 users need different combinations of MET information, one may need to setup 10 separate MQs to meet their requirement!  It appears that AMHS which allows one to specify recipients still has its value in active MET information distribution.
+[Update] A recent discussion with our French experts indicated that MQ may not be a suitable mean for distribution of different sets of MET information to different users; a large number of MQs may needed to be set up.  In the worst case if all 10 users need different combinations of MET information, one may need to setup 10 separate MQs to meet their requirement!  It appears that AMHS which allows one to specify recipients still has its value in active MET information distribution.
 
 ### 2. What is the need of our end-users?  Information or information service?
 
