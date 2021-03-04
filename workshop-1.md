@@ -79,3 +79,11 @@ Up to this moment we usually describe the MET information we provide in terms of
 Shall we align the MET information being provided among MSPs or the MET information service?  How can we align information services if we allow MSPs to provide direct B2C services to local and remote aviation stakeholders?
 
 ### 3. Should MET information be exchanged solely on the IP network serving AFS or be extended to include Internet under the SWIM context?
+
+**Choy's argument**
+
+There is no doubt that the AFS has been designed to be a highly available and safe medium for exchange of aviation information.  It possess characteristics of an Intranet (accessible by (limited) members of the aviation community, isolated communication infrastructure, safe (and hence less effort in protecting transactions), carefully planned traffic capacity and timeliness, etc.).  Some MET related data (OPMET) has the luxury of being exchanged over AFS, but the majority of MET information supporting operation of the aviation community is being exchanged through other medium like private network, satellite and Internet (e.g. WAFCs products).  There is currently no indication how we should deal with this multi-medium exchange in SWIM.  The famous diagram of the SWIM layers:
+
+<p align="center"><a href="https://user-images.githubusercontent.com/30064374/109994104-f31f5900-7d47-11eb-91d0-5455e7f61b77.png"><img src="https://user-images.githubusercontent.com/30064374/109994104-f31f5900-7d47-11eb-91d0-5455e7f61b77.png" width="50%"/></a></p>
+
+does not give any clues to the bottom-most two layers whether they should be a single medium, multiple but isolated mediums or multiple and connected mediums.  Each of these types have different challenges (e.g. high price for an isolated medium supporting high traffic, complexity of multiple but isolated mediums and security issues for multiple and connected mediums).  
